@@ -1,0 +1,2 @@
+(function(){var b=document.querySelector('.burger'),n=document.getElementById('navlinks');if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});}
+var t=document.querySelector('.navitem>button');if(t){t.addEventListener('click',function(){var p=t.parentNode,o=p.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false')});}})();
